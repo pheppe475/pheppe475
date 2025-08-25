@@ -2,7 +2,7 @@
 
 Perkenalkan nama saya **Leviyanda Salsabila**.<br>
 
-Saya seorang Mahasiswi**politeknik negeri jakarta**di [Dicoding](https://www.dicoding.com/).<br>
+Saya seorang Mahasiswi**politeknik negeri jakarta**.<br>
 
 Saya seorang **student academy**di [Dicoding](https://www.dicoding.com/).<br>
 
